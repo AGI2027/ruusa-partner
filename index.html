@@ -1,0 +1,169 @@
+<!doctype html><html lang="ru" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RUUSA — партнёрство: товары из США с личным провозом</title>
+<meta name="robots" content="noindex,nofollow"><meta name="description" content="RUUSA: заказы из США через Telegram, личный провоз, московский хаб, доставка по РФ. Модель прибыли и партнёрство 70/30.">
+<meta property="og:type" content="website"><meta property="og:title" content="RUUSA — партнёрство: товары из США с личным провозом">
+<meta property="og:description" content="Модель: 206,7 тыс. ₽ чистой прибыли в месяц в базовом сценарии. Калькулятор, сценарии, презентация.">
+<meta property="og:image" content="https://agi2027.github.io/ruusa-partner/img/og.png"><meta property="og:url" content="https://agi2027.github.io/ruusa-partner/"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B1530"><link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<style>@font-face{font-family:Manrope;src:url(fonts/Manrope-400.ttf) format('truetype');font-weight:400;font-display:swap}@font-face{font-family:Manrope;src:url(fonts/Manrope-600.ttf) format('truetype');font-weight:600;font-display:swap}@font-face{font-family:Manrope;src:url(fonts/Manrope-700.ttf) format('truetype');font-weight:700;font-display:swap}@font-face{font-family:Manrope;src:url(fonts/Manrope-800.ttf) format('truetype');font-weight:800;font-display:swap}@font-face{font-family:Playfair;src:url(fonts/Playfair-700.ttf) format('truetype');font-weight:700;font-display:swap}
+:root{--bg:#0B1530;--bg2:#14213D;--card:rgba(255,255,255,.05);--line:rgba(247,238,219,.13);--fg:#F7EEDB;--mute:rgba(247,238,219,.66);--gold:#D4A63A;--gold2:#EBCB7A;--blue:#8FB3FF;--green:#7FD6A4;--red:#E46F5C}
+[data-theme=light]{--bg:#FBF6EA;--bg2:#F1E6CD;--card:#fff;--line:rgba(20,33,61,.1);--fg:#14213D;--mute:rgba(20,33,61,.66);--gold:#A87C17;--gold2:#C9A44C}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--fg);font-size:17px;line-height:1.55;transition:background .4s,color .4s;overflow-x:hidden}
+a{color:inherit}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,.serif{font-family:Playfair,Georgia,serif;font-weight:700;letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.6vw,54px);line-height:1.08;margin:12px 0 18px}
+.kick{color:var(--gold);font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:13px;display:flex;gap:12px;align-items:center}
+.kick:before{content:"";width:40px;height:2px;background:var(--gold)}
+.g{color:var(--gold)}
+.mute{color:var(--mute)}
+nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 78%,transparent);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;gap:10px;align-items:center;font-family:Playfair;font-weight:700;letter-spacing:.14em;text-decoration:none}
+.links{display:flex;gap:22px;font-size:15px}
+.links a{text-decoration:none;opacity:.8}.links a:hover{opacity:1;color:var(--gold)}
+.tbtn{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:30px;padding:8px 14px;cursor:pointer;font:inherit;font-size:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:#0B1530;font-weight:800;padding:16px 26px;border-radius:50px;text-decoration:none;transition:transform .2s,box-shadow .2s;border:0;cursor:pointer;font-size:16px}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(212,166,58,.3)}
+.btn.o{background:transparent;color:var(--fg);border:1.5px solid var(--line)}
+section{padding:96px 0;position:relative}
+.hero{padding:90px 0 70px;overflow:hidden;position:relative}
+.hero h1{font-size:clamp(42px,6.4vw,88px);line-height:1;max-width:780px}
+.hero p{font-size:20px;max-width:640px;margin:26px 0 34px;color:var(--mute)}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;pointer-events:none;animation:float 14s ease-in-out infinite}
+@keyframes float{50%{transform:translate(30px,-30px) scale(1.08)}}
+.route{position:absolute;right:0;top:120px;width:min(500px,40vw);opacity:.9;pointer-events:none}
+[data-theme=light] .orb{opacity:.16}
+.route path{stroke-dasharray:4 14;animation:dash 3s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-180}}
+.plane{offset-path:path("M60 300 C 200 40, 480 40, 600 300");animation:fly 7s ease-in-out infinite;offset-rotate:auto}
+@keyframes fly{0%{offset-distance:0%;opacity:0}10%{opacity:1}90%{opacity:1}100%{offset-distance:100%;opacity:0}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+[data-theme=light] .card{box-shadow:0 14px 40px rgba(20,33,61,.06)}
+.num{font-family:Playfair;font-size:clamp(26px,3vw,40px);line-height:1.05;white-space:nowrap}
+.lbl{color:var(--mute);font-size:14px;margin-top:8px}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--gold);color:var(--gold);border-radius:20px;padding:3px 10px;vertical-align:middle}
+.chain{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:34px}
+.step{cursor:pointer;text-align:left;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 14px;transition:.25s}
+.step b{display:flex;width:38px;height:38px;border-radius:50%;align-items:center;justify-content:center;background:var(--line);font-family:Playfair;font-size:18px;margin-bottom:12px;transition:.25s}
+.step.on{border-color:var(--gold);transform:translateY(-4px)}
+.step.on b{background:var(--gold);color:#0B1530}
+.step span{font-weight:700;font-size:15px;line-height:1.25;display:block}
+.detail{margin-top:18px;min-height:76px;font-size:19px}
+.calc{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;margin-top:30px}
+.rng{margin:22px 0}
+.rng label{display:flex;justify-content:space-between;font-weight:700}
+.rng output{color:var(--gold);font-family:Playfair;font-size:22px}
+input[type=range]{width:100%;accent-color:var(--gold);height:30px;margin-top:6px}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.bar{display:flex;height:46px;border-radius:14px;overflow:hidden;font-weight:800;font-size:14px;margin:14px 0}
+.bar div{display:flex;align-items:center;padding:0 14px;color:#0B1530;transition:width .4s}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.tab{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--fg);padding:10px 18px;border-radius:30px;font-weight:700}
+.tab.on{background:var(--gold);color:#0B1530;border-color:var(--gold)}
+.chartwrap{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px}
+svg.ch{width:100%;height:auto;display:block}
+.draw{stroke-dasharray:2400;stroke-dashoffset:2400;transition:stroke-dashoffset 2.2s ease}
+.in .draw{stroke-dashoffset:0}
+.live{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:26px}
+.live a{display:flex;gap:14px;align-items:center;text-decoration:none;transition:.2s}
+.live a:hover{border-color:var(--gold);transform:translateX(4px)}
+.dot{width:10px;height:10px;border-radius:50%;background:#5BD08C;box-shadow:0 0 0 0 rgba(91,208,140,.6);animation:pulse 2s infinite;flex:none}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(91,208,140,0)}}
+.shots{display:grid;grid-template-columns:2.2fr 1fr 1fr;gap:16px;margin-top:30px;align-items:start}
+.shots img{width:100%;border-radius:18px;border:1px solid var(--line);display:block;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.dl{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:26px}
+.dl a{text-decoration:none;display:block}
+.dl a:hover{border-color:var(--gold)}
+.ext{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--gold)}
+footer{padding:60px 0 80px;border-top:1px solid var(--line)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.orb,.plane,.route path{animation:none}.draw{stroke-dashoffset:0}}
+.two{grid-template-columns:1fr 1fr}.sc2{grid-template-columns:1.6fr 1fr}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+@media(max-width:900px){.stats.two,.calc.sc2{grid-template-columns:1fr}.stats .num{white-space:normal;font-size:28px}.route{display:none}.links{display:none}.stats{grid-template-columns:1fr 1fr}.chain{grid-template-columns:1fr 1fr}.calc{grid-template-columns:1fr}.live{grid-template-columns:1fr}.shots{grid-template-columns:1fr 1fr}.shots img:first-child{grid-column:1/-1}.dl{grid-template-columns:1fr 1fr}.route{opacity:.25}section{padding:70px 0}}
+</style></head><body>
+<nav><div class="w"><a class="brand" href="#top"><svg width="34" height="34" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<circle cx="50" cy="50" r="48" fill="none"/><circle cx="50" cy="50" r="44" fill="none" stroke="#D4A63A" stroke-width="1.6"/>
+<path d="M50 14.5l1.9 5.6h5.9l-4.8 3.5 1.8 5.6-4.8-3.4-4.8 3.4 1.8-5.6-4.8-3.5h5.9z" fill="#D4A63A"/>
+<text x="50" y="72" text-anchor="middle" font-family="Playfair" font-weight="700" font-size="46" fill="#F7EEDB">R</text></svg>RUUSA</a><div class="links"><a href="#how">Как работает</a><a href="#calc">Калькулятор</a><a href="#sc">Сценарии</a><a href="#live">Уже работает</a><a href="#files">Материалы</a></div>
+<button class="tbtn" id="theme" aria-label="Переключить тему">Светлая тема</button></div></nav>
+<header class="hero" id="top"><div class="orb" style="width:520px;height:520px;background:#24366A;right:-120px;top:-160px"></div><div class="orb" style="width:380px;height:380px;background:#4a3a1a;left:-140px;bottom:-120px;animation-delay:-6s"></div>
+<svg class="route" viewBox="0 0 660 360" aria-hidden="true"><path d="M60 300 C 200 40, 480 40, 600 300" fill="none" stroke="var(--gold)" stroke-width="3" stroke-linecap="round"/>
+<circle cx="60" cy="300" r="9" fill="var(--gold)"/><circle cx="600" cy="300" r="9" fill="var(--gold)"/>
+<text x="60" y="340" text-anchor="middle" font-weight="800" font-size="18" fill="var(--fg)" letter-spacing="3">США</text><text x="600" y="340" text-anchor="middle" font-weight="800" font-size="18" fill="var(--fg)" letter-spacing="3">МОСКВА</text>
+<g class="plane"><path d="M-22 0 L22 -3 L28 0 L22 3 Z M-3 -1 L-12 -18 L-5 -18 L10 -2 Z M-3 1 L-12 18 L-5 18 L10 2 Z" fill="var(--fg)"/></g></svg><div class="w" style="position:relative"><div class="kick">Партнёрское предложение · 16.12.2026</div>
+<h1>Товары из США под заказ — <span class="g">с личным провозом</span></h1>
+<p>Заказы приходят через Telegram и сайты, клиент вносит 50% до закупки, партнёр привозит товар в багаже, владелец доставляет по России. Ниже — модель прибыли, которую можно покрутить самому.</p>
+<div style="display:flex;gap:14px;flex-wrap:wrap"><a class="btn" href="https://t.me/Man_GPT" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn o" href="files/B1-RUUSA-Presentation.pdf">Открыть презентацию</a></div>
+<div class="stats rv"><div class="card"><div class="num g" data-c="206.7" data-d="1" data-s=" тыс. ₽">0</div><div class="lbl">чистая прибыль в месяц, базовый сценарий <span class="tag">модель</span></div></div>
+<div class="card"><div class="num" data-c="404" data-s=" млрд ₽">0</div><div class="lbl">трансграничные онлайн-заказы в РФ за 2025 год, +22,8% (Data Insight / GBS)</div></div>
+<div class="card"><div class="num" data-c="46" data-s=" кг">0</div><div class="lbl">ёмкость рейса: 2 места по 23 кг</div></div>
+<div class="card"><div class="num" data-c="50" data-s=" кг">0</div><div class="lbl">в месяц достаточно для цели 100 000 ₽ <span class="tag">модель</span></div></div></div></div></header>
+<section id="how"><div class="w rv"><div class="kick">Как это работает</div><h2>Семь шагов — <span class="g">нажмите на любой</span></h2><div class="chain"><button class="step" data-t="Клиент присылает ссылку или запрос в бот, на сайт, в канал или на Авито."><b>1</b><span>Заявка</span></button><button class="step" data-t="Менеджер считает цену за 48 часов по курсу ЦБ, клиент вносит 50%."><b>2</b><span>Предоплата 50%</span></button><button class="step" data-t="Партнёр покупает оригинал под конкретный заказ — без остатков."><b>3</b><span>Закупка в США</span></button><button class="step" data-t="2 чемодана до 23 кг (75×50×30 см), 2–4 рейса в месяц; оформление — по режиму, который определяет брокер."><b>4</b><span>Личный провоз</span></button><button class="step" data-t="Владелец встречает рейс, проверяет, фотографирует и упаковывает."><b>5</b><span>Московский хаб</span></button><button class="step" data-t="Отправка по всей России, трек-номер в боте."><b>6</b><span>СДЭК / Авито</span></button><button class="step" data-t="Клиент оплачивает остаток и доставку отдельно."><b>7</b><span>Остаток 50%</span></button></div><div class="detail" id="detail"></div>
+<div class="stats two" style="margin-top:30px"><div class="card"><div class="tag">партнёр-инвестор</div><p style="margin-top:12px">Капитал на закупки под предоплату, личный провоз 2–4 рейса в месяц, закупка в США, контроль метрик.</p></div>
+<div class="card"><div class="tag" style="border-color:var(--blue);color:var(--blue)">владелец (CEO)</div><p style="margin-top:12px">Продажи, воронки, сайты, боты, каналы, менеджеры; встреча рейса и московский хаб; доставка СДЭК и Авито; RUUSA Hub.</p></div></div></div></section>
+<section id="calc" style="background:var(--bg2)"><div class="w rv"><div class="kick">Калькулятор</div><h2>Сколько приносит месяц <span class="tag">модель</span></h2>
+<div class="tabs"><button class="tab" data-sc="0">Консервативный</button><button class="tab on" data-sc="1">Базовый</button><button class="tab" data-sc="2">Оптимистичный</button></div>
+<div class="calc"><div class="card">
+<div class="rng"><label for="fl">Рейсов в месяц <output id="flo"></output></label><input id="fl" type="range" min="1" max="4" step="1" value="3"></div>
+<div class="rng"><label for="ld">Загрузка рейса (46 кг) <output id="ldo"></output></label><input id="ld" type="range" min="40" max="100" step="5" value="85"></div>
+<div class="rng"><label for="pk">Чистая прибыль на кг <output id="pko"></output></label><input id="pk" type="range" min="500" max="4000" step="10" value="1760"></div>
+<p class="lbl">Прибыль на кг — после прямых затрат, рекламы и налогов. В модели C1: 1 505 / 1 762 / 2 745 ₽ по сценариям.</p></div>
+<div class="card"><div class="res"><div><div class="num" id="ckg"></div><div class="lbl" id="cord"></div></div><div><div class="num g" id="cnet"></div><div class="lbl">чистая прибыль в месяц</div></div></div>
+<div class="bar"><div style="width:70%;background:var(--gold)">Партнёр 70%</div><div style="width:30%;background:var(--blue)">30%</div></div>
+<div class="res"><div><div class="num" id="cp" style="font-size:30px"></div><div class="lbl">партнёру</div></div><div><div class="num" id="co" style="font-size:30px"></div><div class="lbl">владельцу</div></div></div>
+<div style="margin-top:20px"><div style="display:flex;justify-content:space-between" class="lbl"><span>Цель 100 000 ₽</span><span id="cg"></span></div><div style="height:8px;background:var(--line);border-radius:8px;margin-top:8px;overflow:hidden"><div id="cgb" style="height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width .4s"></div></div></div>
+<p class="lbl" style="margin-top:14px">70/30 — стартовая партнёрская модель, пересматривается после выхода на целевой уровень и по итогам первых 90 дней.</p></div></div></div></section>
+<section id="sc"><div class="w rv"><div class="kick">Сценарии</div><h2>Чистая прибыль на кг против <span class="g">требуемой для цели</span> <span class="tag">модель</span></h2>
+<div class="calc sc2" style="align-items:start"><div class="chartwrap"><svg class="ch" viewBox="0 0 1100 560" role="img" aria-label="Чистая прибыль на кг и требуемая для цели 100 000 ₽"><line x1="70" x2="1080" y1="500" y2="500" stroke="var(--line)"/><text x="60" y="505" text-anchor="end" font-size="15" fill="var(--mute)">0</text><line x1="70" x2="1080" y1="406" y2="406" stroke="var(--line)"/><text x="60" y="411" text-anchor="end" font-size="15" fill="var(--mute)">1 000</text><line x1="70" x2="1080" y1="312" y2="312" stroke="var(--line)"/><text x="60" y="317" text-anchor="end" font-size="15" fill="var(--mute)">2 000</text><line x1="70" x2="1080" y1="218" y2="218" stroke="var(--line)"/><text x="60" y="223" text-anchor="end" font-size="15" fill="var(--mute)">3 000</text><line x1="70" x2="1080" y1="124" y2="124" stroke="var(--line)"/><text x="60" y="129" text-anchor="end" font-size="15" fill="var(--mute)">4 000</text><line x1="70" x2="1080" y1="30" y2="30" stroke="var(--line)"/><text x="60" y="35" text-anchor="end" font-size="15" fill="var(--mute)">5 000</text><text x="70" y="528" text-anchor="middle" font-size="15" fill="var(--mute)">0</text><text x="272" y="528" text-anchor="middle" font-size="15" fill="var(--mute)">50</text><text x="474" y="528" text-anchor="middle" font-size="15" fill="var(--mute)">100</text><text x="676" y="528" text-anchor="middle" font-size="15" fill="var(--mute)">150</text><text x="878" y="528" text-anchor="middle" font-size="15" fill="var(--mute)">200</text><text x="1080" y="528" text-anchor="middle" font-size="15" fill="var(--mute)">250</text><text x="1080" y="554" text-anchor="end" font-size="14" fill="var(--mute)">кг в месяц</text><text x="70" y="18" font-size="14" fill="var(--mute)">₽ чистой прибыли на кг</text><polyline class="draw" points="150.8,30.0 158.9,72.7 167.0,108.3 175.0,138.5 183.1,164.3 191.2,186.7 199.3,206.2 207.4,223.5 215.4,238.9 223.5,252.6 231.6,265.0 239.7,276.2 247.8,286.4 255.8,295.7 263.9,304.2 272.0,312.0 280.1,319.2 288.2,325.9 296.2,332.1 304.3,337.9 312.4,343.3 320.5,348.4 328.6,353.1 336.6,357.6 344.7,361.8 352.8,365.7 360.9,369.4 369.0,373.0 377.0,376.3 385.1,379.5 393.2,382.5 401.3,385.4 409.4,388.1 417.4,390.7 425.5,393.2 433.6,395.6 441.7,397.8 449.8,400.0 457.8,402.1 465.9,404.1 474.0,406.0 482.1,407.8 490.2,409.6 498.2,411.3 506.3,413.0 514.4,414.5 522.5,416.1 530.6,417.5 538.6,419.0 546.7,420.3 554.8,421.7 562.9,423.0 571.0,424.2 579.0,425.4 587.1,426.6 595.2,427.7 603.3,428.8 611.4,429.9 619.4,430.9 627.5,431.9 635.6,432.9 643.7,433.8 651.8,434.7 659.8,435.6 667.9,436.5 676.0,437.3 684.1,438.2 692.2,439.0 700.2,439.7 708.3,440.5 716.4,441.2 724.5,442.0 732.6,442.7 740.6,443.4 748.7,444.0 756.8,444.7 764.9,445.3 773.0,446.0 781.0,446.6 789.1,447.2 797.2,447.8 805.3,448.4 813.4,448.9 821.4,449.5 829.5,450.0 837.6,450.5 845.7,451.0 853.8,451.5 861.8,452.0 869.9,452.5 878.0,453.0 886.1,453.5 894.2,453.9 902.2,454.4 910.3,454.8 918.4,455.2 926.5,455.7 934.6,456.1 942.6,456.5 950.7,456.9 958.8,457.3 966.9,457.7 975.0,458.0 983.0,458.4 991.1,458.8 999.2,459.1 1007.3,459.5 1015.4,459.8 1023.4,460.2 1031.5,460.5 1039.6,460.8 1047.7,461.2 1055.8,461.5 1063.8,461.8 1071.9,462.1 1080.0,462.4" fill="none" stroke="var(--red)" stroke-width="3" stroke-dasharray="9 7"/><text x="207" y="212" font-size="16" font-weight="700" fill="var(--red)">нужно для 100 000 ₽</text><polyline class="draw" points="150.8,368.7 191.2,323.1 231.6,300.3 272.0,286.6 312.4,277.5 352.8,271.0 393.2,266.1 433.6,341.4 474.0,338.4 514.4,335.9 554.8,333.8 595.2,332.1 635.6,330.6 676.0,329.3 716.4,328.2 756.8,327.1 797.2,326.3 837.6,325.5 878.0,324.7 918.4,324.1 958.8,323.5 999.2,322.9 1039.6,322.5" fill="none" stroke="var(--gold)" stroke-width="4" stroke-linejoin="round"/><line x1="413" x2="413" y1="500" y2="218" stroke="var(--mute)" stroke-dasharray="3 6"/><text x="421" y="476" font-size="14" fill="var(--mute)">≈85 кг: НДС на УСН</text><circle class="pt" cx="330.2" cy="358.6" r="10" fill="var(--blue)" stroke="var(--bg)" stroke-width="3" style="transition:r .3s"/><text x="330.2" y="398.6" text-anchor="middle" font-size="15" font-weight="700" fill="var(--fg)">Консервативный</text><circle class="pt" cx="543.9" cy="334.4" r="10" fill="var(--gold)" stroke="var(--bg)" stroke-width="3" style="transition:r .3s"/><text x="543.9" y="374.4" text-anchor="middle" font-size="15" font-weight="700" fill="var(--fg)">Базовый</text><circle class="pt" cx="776.2" cy="242.0" r="10" fill="var(--green)" stroke="var(--bg)" stroke-width="3" style="transition:r .3s"/><text x="776.2" y="216.0" text-anchor="middle" font-size="15" font-weight="700" fill="var(--fg)">Оптимистичный</text></svg></div>
+<div class="card"><div class="tabs" style="margin-top:0"><button class="tab">Консерв.</button><button class="tab">Базовый</button><button class="tab">Оптим.</button></div>
+<div class="num g" id="sn"></div><div class="lbl">чистая прибыль в месяц на полной мощности</div><p class="lbl" id="sd" style="margin:14px 0"></p>
+<div class="res"><div><div class="serif" style="font-size:24px" id="sk"></div><div class="lbl">в месяц</div></div><div><div class="serif" style="font-size:24px" id="sp"></div><div class="lbl">партнёру 70%</div></div></div>
+<div style="margin-top:16px"><div class="serif" style="font-size:24px" id="sy"></div><div class="lbl">чистая прибыль за 12 месяцев с выходом на мощность</div></div></div></div>
+<p class="lbl" style="margin-top:14px">Данные: C1-RUUSA-Financial-Model.xlsx, листы Scenarios и Breakeven. Консервативный сценарий — 97% цели; при выручке выше 20 млн ₽ в год на УСН появляется НДС, это учтено.</p></div></section>
+<section id="live" style="background:var(--bg2)"><div class="w rv"><div class="kick">Уже работает</div><h2>Платформа собрана — <span class="g">проверено 16.12.2026</span></h2>
+<div class="shots"><img src="img/shop.webp" alt="Сайт RUUSA" loading="lazy" width="720" height="450"><img src="img/miniapp.webp" alt="Mini App магазина" loading="lazy" width="215" height="450"><img src="img/channel.webp" alt="Канал @ruusashop" loading="lazy" width="215" height="450"></div>
+<div class="live"><a class="card" href="https://adminsruusa.pplx.app" target="_blank" rel="noopener"><span class="dot"></span><span><b>RUUSA Hub</b> <span class="g">adminsruusa.pplx.app</span></span></a><a class="card" href="https://t.me/ruusa_bot" target="_blank" rel="noopener"><span class="dot"></span><span><b>Бот магазина</b> <span class="g">@ruusa_bot</span></span></a><a class="card" href="https://t.me/beautyvibeshopbot" target="_blank" rel="noopener"><span class="dot"></span><span><b>Бот Beauty Vibe</b> <span class="g">@beautyvibeshopbot</span></span></a><a class="card" href="https://t.me/ruusaadminbot" target="_blank" rel="noopener"><span class="dot"></span><span><b>Админ-бот</b> <span class="g">@ruusaadminbot</span></span></a><a class="card" href="https://t.me/ruusashop" target="_blank" rel="noopener"><span class="dot"></span><span><b>Канал RUUSA</b> <span class="g">@ruusashop</span></span></a><a class="card" href="https://t.me/beautivib" target="_blank" rel="noopener"><span class="dot"></span><span><b>Канал Beauty Vibe</b> <span class="g">@beautivib</span></span></a><a class="card" href="https://t.me/ruusagroup" target="_blank" rel="noopener"><span class="dot"></span><span><b>Сообщество</b> <span class="g">@ruusagroup</span></span></a><a class="card" href="https://agi2027.github.io/RUUSA-SHOP-V0/" target="_blank" rel="noopener"><span class="dot"></span><span><b>Сайт RUUSA</b> <span class="g">RUUSA-SHOP-V0</span></span></a><a class="card" href="https://agi2027.github.io/BEAUTY-VIBE-SHOP-V0/" target="_blank" rel="noopener"><span class="dot"></span><span><b>Сайт Beauty Vibe</b> <span class="g">BEAUTY-VIBE-SHOP-V0</span></span></a><a class="card" href="https://agi2027.github.io/" target="_blank" rel="noopener"><span class="dot"></span><span><b>Портал</b> <span class="g">agi2027.github.io</span></span></a></div></div></section>
+<section id="files"><div class="w rv"><div class="kick">Материалы</div><h2>Всё для решения — <span class="g">в одном месте</span></h2><div class="dl"><a class="card" href="files/B1-RUUSA-Presentation.pdf" download><div class="ext">PDF</div><div style="font-weight:800;margin-top:6px">Презентация</div><div class="lbl">PDF · 14 слайдов</div></a><a class="card" href="files/A1-RUUSA-OnePager.pdf" download><div class="ext">PDF</div><div style="font-weight:800;margin-top:6px">One-pager</div><div class="lbl">PDF · 1 страница</div></a><a class="card" href="files/C1-RUUSA-Financial-Model.xlsx" download><div class="ext">XLSX</div><div style="font-weight:800;margin-top:6px">Финансовая модель</div><div class="lbl">XLSX · формулы</div></a><a class="card" href="files/C4-RUUSA-Terms-and-Assumptions.pdf" download><div class="ext">PDF</div><div style="font-weight:800;margin-top:6px">Допущения</div><div class="lbl">PDF · источники</div></a><a class="card" href="files/C5-RUUSA-Plan-30-60-90.pdf" download><div class="ext">PDF</div><div style="font-weight:800;margin-top:6px">План 30-60-90</div><div class="lbl">PDF</div></a></div></div></section>
+<footer><div class="w"><div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;align-items:center"><div><div class="serif" style="font-size:30px">Обсудим первый рейс?</div>
+<p class="mute" style="margin-top:6px">Telegram <a href="https://t.me/Man_GPT">@Man_GPT</a> · <a href="mailto:codesi@proton.me">codesi@proton.me</a></p></div><a class="btn" href="https://t.me/Man_GPT" target="_blank" rel="noopener">Написать в Telegram</a></div>
+<p class="lbl" style="margin-top:30px">Все финансовые значения — модель на 16.12.2026. Источники: ЦБ РФ, ФНС, ФТС, СДЭК, Авито, Data Insight. Не является офертой.</p></div></footer>
+<a class="btn fab" href="https://t.me/Man_GPT" target="_blank" rel="noopener" aria-label="Написать в Telegram">Telegram</a>
+<script>window.__D={"s": [{"name": "Консервативный", "flights": 2, "load": 0.7, "markup": 0.5, "ads": 20000, "kg": 64.4, "orders": 80.5, "net": 96905.1186300876, "net_kg": 1504.73786692683, "req_kg": 1552.7950310559, "y_net": 1074670.61583849, "y_partner": 752269.43108694}, {"name": "Базовый", "flights": 3, "load": 0.85, "markup": 0.6, "ads": 30000, "kg": 117.3, "orders": 146.625, "net": 206679.40224917, "net_kg": 1761.9727386971, "req_kg": 852.514919011083, "y_net": 2352690.00249947, "y_partner": 1646883.00174963}, {"name": "Оптимистичный", "flights": 4, "load": 0.95, "markup": 0.7, "ads": 45000, "kg": 174.8, "orders": 218.5, "net": 479766.582274528, "net_kg": 2744.66008166206, "req_kg": 572.0823798627, "y_net": 5366083.95683844, "y_partner": 3756258.7697869}], "grid": [{"kg": 10, "nk": -289.35852}, {"kg": 20, "nk": 1396.9253923}, {"kg": 30, "nk": 1881.88580896667}, {"kg": 40, "nk": 2124.3660173}, {"kg": 50, "nk": 2269.8541423}, {"kg": 60, "nk": 2366.84622563333}, {"kg": 70, "nk": 2436.12628515714}, {"kg": 80, "nk": 2488.0863298}, {"kg": 90, "nk": 1686.72738845556}, {"kg": 100, "nk": 1719.0580829}, {"kg": 110, "nk": 1745.51046926364}, {"kg": 120, "nk": 1767.55412456667}, {"kg": 130, "nk": 1786.20644828462}, {"kg": 140, "nk": 1802.19415432857}, {"kg": 150, "nk": 1816.05016623333}, {"kg": 160, "nk": 1828.17417665}, {"kg": 170, "nk": 1838.8718329}, {"kg": 180, "nk": 1848.38086067778}, {"kg": 190, "nk": 1856.88893816316}, {"kg": 200, "nk": 1864.5462079}, {"kg": 210, "nk": 1871.47421385238}, {"kg": 220, "nk": 1877.77240108182}, {"kg": 230, "nk": 1883.52291985652}, {"kg": 240, "nk": 1888.79422873333}], "min": 50, "usd": 83.3603};
+const D=window.__D;const f=(x,d=0)=>x.toLocaleString('ru-RU',{maximumFractionDigits:d,minimumFractionDigits:d});
+const r=x=>f(Math.round(x))+'\u00a0₽';
+// theme
+const root=document.documentElement,tb=document.getElementById('theme');
+const setT=t=>{root.dataset.theme=t;tb.textContent=t==='light'?'Тёмная тема':'Светлая тема';try{localStorage.setItem('rt',t)}catch(e){}};
+let t0='dark';try{t0=localStorage.getItem('rt')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){}
+setT(t0);tb.onclick=()=>setT(root.dataset.theme==='light'?'dark':'light');
+// reveal + counters
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-c]').forEach(count);io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+function count(el){if(el.dataset.done)return;el.dataset.done=1;const to=+el.dataset.c,d=+(el.dataset.d||0),suf=el.dataset.s||'';const t=performance.now();
+ const st=n=>{const p=Math.min(1,(n-t)/1600),e=1-Math.pow(1-p,3);el.textContent=f(to*e,d)+suf;if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)}
+// chain
+const steps=document.querySelectorAll('.step'),det=document.getElementById('detail');let si=0,auto;
+const pick=i=>{steps.forEach((s,j)=>s.classList.toggle('on',j<=i));det.innerHTML='<b class="g">Шаг '+(i+1)+'.</b> '+steps[i].dataset.t;si=i};
+steps.forEach((s,i)=>s.onclick=()=>{clearInterval(auto);pick(i)});pick(0);auto=setInterval(()=>pick((si+1)%7),2600);
+// calc
+const $=id=>document.getElementById(id);
+function calc(){const fl=+$('fl').value,ld=+$('ld').value/100,pk=+$('pk').value;$('flo').textContent=fl;$('ldo').textContent=Math.round(ld*100)+'%';$('pko').textContent=f(pk)+' ₽';
+ const kg=fl*46*ld,net=kg*pk;$('ckg').textContent=f(kg,1)+' кг';$('cnet').textContent=r(net);$('cp').textContent=r(net*.7);$('co').textContent=r(net*.3);
+ const goal=Math.min(100,net/1000);$('cg').textContent=Math.round(net/1000)+'% цели';$('cgb').style.width=goal+'%';
+ $('cord').textContent=f(kg/0.8)+' заказов'}
+['fl','ld','pk'].forEach(i=>$(i).oninput=calc);calc();
+document.querySelectorAll('[data-sc]').forEach(b=>b.onclick=()=>{const s=D.s[+b.dataset.sc];$('fl').value=s.flights;$('ld').value=Math.round(s.load*100);$('pk').value=Math.round(s.net_kg/10)*10;calc();
+ document.querySelectorAll('[data-sc]').forEach(x=>x.classList.toggle('on',x===b))});
+// scenario tabs
+function sc(i){const s=D.s[i];document.querySelectorAll('#sc .tab').forEach((x,j)=>x.classList.toggle('on',j===i));
+ $('sn').textContent=r(s.net);$('sk').textContent=f(s.kg,1)+' кг';$('sp').textContent=r(s.net*.7);$('sy').textContent=r(s.y_net);
+ $('sd').textContent=s.flights+' рейса · загрузка '+Math.round(s.load*100)+'% · наценка '+Math.round(s.markup*100)+'% · реклама '+r(s.ads)+' в месяц';
+ document.querySelectorAll('.pt').forEach((p,j)=>p.setAttribute('r',j===i?16:10))}
+document.querySelectorAll('#sc .tab').forEach((x,i)=>x.onclick=()=>sc(i));sc(1);
+</script></body></html>
