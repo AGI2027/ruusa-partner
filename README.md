@@ -6,3 +6,9 @@
 - Сайт: https://agi2027.github.io/ruusa-partner/
 - Mini App: https://agi2027.github.io/ruusa-partner/miniapp/
 - Контакты: Telegram [@Man_GPT](https://t.me/Man_GPT) · codesi@proton.me
+
+## Презентация
+
+- Веб-версия: [presentation/](https://agi2027.github.io/ruusa-partner/presentation/)
+- PDF: [presentation/RUUSA-Presentation.pdf](https://agi2027.github.io/ruusa-partner/presentation/RUUSA-Presentation.pdf)
+- Публичная версия без долей и сумм финансирования. Личная версия с моделью передаётся партнёру лично.
