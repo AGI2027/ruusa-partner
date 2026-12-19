@@ -15,16 +15,16 @@ ol{padding-left:20px}li{margin:4px 0}a{color:var(--acc)}.fb{display:none;positio
 <circle cx="50" cy="50" r="48" fill="none"/><circle cx="50" cy="50" r="44" fill="none" stroke="#D4A63A" stroke-width="1.6"/>
 <path d="M50 14.5l1.9 5.6h5.9l-4.8 3.5 1.8 5.6-4.8-3.4-4.8 3.4 1.8-5.6-4.8-3.5h5.9z" fill="#D4A63A"/>
 <text x="50" y="72" text-anchor="middle" font-family="Playfair" font-weight="700" font-size="46" fill="#F7EEDB">R</text></svg><b style="letter-spacing:.14em">RUUSA</b> <span class="tag">модель</span></div>
-<h1>Товары из США — <span class="g">с личным провозом</span></h1><p class="hint">Партнёрское предложение · 19.12.2026</p>
+<h1>Товары из США — <span class="g">личный провоз и курьерская доставка по РФ</span></h1><p class="hint">Партнёрское предложение · 19.12.2026</p>
 <div class="tabs"><button class="tab" data-i="0">Консерв.</button><button class="tab on" data-i="1">Базовый</button><button class="tab" data-i="2">Оптим.</button></div>
 <div class="card"><div class="hint">Чистая прибыль в месяц</div><div class="n g" id="net"></div><div class="hint" id="desc"></div>
 </div>
-<div class="row"><div class="card"><div class="n" id="kg" style="font-size:22px"></div><div class="hint">в месяц</div></div><div class="card"><div class="n" style="font-size:22px">10 000 $</div><div class="hint">товаров за рейс при 46 кг</div></div></div>
-<div class="card"><b>Как работает</b><ol class="hint" style="margin-top:6px"><li>Заявка в боте или на сайте</li><li>Предоплата 50%, расчёт за 48 ч</li><li>Закупка в США под заказ</li><li>Личный провоз, 2 × 23 кг</li><li>Доставка на склад</li><li>СДЭК или Авито Доставка</li><li>Остаток 50% и доставка — клиентом</li></ol></div>
+<div class="row"><div class="card"><div class="n" id="kg" style="font-size:22px"></div><div class="hint">в месяц</div></div><div class="card"><div class="n" style="font-size:22px">10 000 $</div><div class="hint">до 10 000 $ товаров за рейс при весе до 46 кг</div></div></div>
+<div class="card"><b>Как работает</b><ol class="hint" style="margin-top:6px"><li>Заявка в боте или на сайте</li><li>Предоплата 50%, расчёт за 48 ч</li><li>Закупка в США под заказ</li><li>Личный провоз, 2 × 23 кг</li><li>Курьерская доставка по РФ</li><li>Трек-номер в боте</li><li>Клиент оплачивает остаток 50%</li></ol></div>
 <div class="card"><b>Материалы</b><p class="hint" style="margin-top:6px">Презентация и модель передаются лично · <a href="../">Сайт с калькулятором</a></p></div>
 <p class="hint">Все цифры — модель на 19.12.2026.</p>
 <a class="fb" id="fb" href="https://t.me/Man_GPT">Связаться</a>
-<script>const D={"s":[{"name":"Консервативный","flights":2,"load":0.7,"markup":0.5,"ads":20000,"kg":35.047236,"orders":70.094472,"net":125000,"net_kg":3567.68195211267},{"name":"Базовый","flights":3,"load":0.85,"markup":0.6,"ads":30000,"kg":68.0917728,"orders":136.1835456,"net":398000,"net_kg":5837.92992501986},{"name":"Оптимистичный","flights":4,"load":0.95,"markup":0.7,"ads":45000,"kg":107.8119736,"orders":215.6239472,"net":834000,"net_kg":7735.98085697332}]};const f=x=>Math.round(x).toLocaleString('ru-RU')+'\u00a0₽';
+<script>const D={"s":[{"name":"Консервативный","flights":2,"load":0.7,"markup":0.65,"ads":20000,"kg":38.5519596,"orders":77.1039192,"net":123000,"net_kg":3181.30958236185,"y_net":1449000},{"name":"Базовый","flights":3,"load":0.85,"markup":0.75,"ads":30000,"kg":74.4753765,"orders":148.950753,"net":400000,"net_kg":5374.02036888522,"y_net":4465000},{"name":"Оптимистичный","flights":4,"load":0.95,"markup":0.85,"ads":45000,"kg":117.3247948,"orders":234.6495896,"net":833000,"net_kg":7100.17101733527,"y_net":9324000}]};const f=x=>Math.round(x).toLocaleString('ru-RU')+'\u00a0₽';
 function show(i){const s=D.s[i];document.querySelectorAll('.tab').forEach((t,j)=>t.classList.toggle('on',j==i));net.textContent=f(s.net);
 kg.textContent=s.kg.toLocaleString('ru-RU',{maximumFractionDigits:1})+' кг';desc.textContent=s.flights+' рейса · загрузка '+Math.round(s.load*100)+'% · наценка '+Math.round(s.markup*100)+'%';
 try{tg&&tg.HapticFeedback&&tg.HapticFeedback.selectionChanged()}catch(e){}}
